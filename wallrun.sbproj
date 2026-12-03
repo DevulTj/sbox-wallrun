@@ -1,0 +1,24 @@
+{
+  "Title": "Wall Running",
+  "Type": "addon",
+  "Org": "devultj",
+  "OrgTitle": null,
+  "Ident": "wallrun",
+  "Schema": 1,
+  "IncludeSourceFiles": false,
+  "Resources": null,
+  "PublishUsedAssetsOnly": false,
+  "PackageReferences": [],
+  "EditorReferences": null,
+  "Mounts": null,
+  "IsStandaloneOnly": false,
+  "AI": {
+    "EnableMcpCommunication": true
+  },
+  "Metadata": {
+    "StartupScene": "scenes/testing_scene.scene",
+    "ParentPackage": "facepunch.sandbox",
+    "WorkshopTags": [],
+    "WorkshopId": 3841934228
+  }
+}
